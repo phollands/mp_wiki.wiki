@@ -6,15 +6,15 @@
   * **[MatrixPilot Info](MatrixPilot.md)**
   * **[Status / Roadmap](ProjectStatus.md)**
   * **MatrixPilot Manual**
-    1. **[Installation](HowToInstall.md)**
-    1. **[Configuration](HowToConfigure.md)**
-    1. **[Flight Plans](FlightPlans.md)**
-      1. [Waypoints](WayPoints.md)**1.** **[UDB Logo](UDBLogo.md)**
-    1. **[Ground Testing](GroundTest.md)**
-    1. **[Flying](Flying.md)**
-    1. **[Optional Hardware](CompatibleHardware.md)**
-    1. **[Compatible Software](CompatibleSoftware.md)**
-    1. **[Hardware In-the Loop SIMulation (HILSIM)](HardwareInLoop.md)**
+    **[Installation](HowToInstall.md)**
+    **[Configuration](HowToConfigure.md)**
+    **[Flight Plans](FlightPlans.md)**
+    **[Waypoints](WayPoints.md)**1.** **[UDB Logo](UDBLogo.md)**
+    **[Ground Testing](GroundTest.md)**
+    **[Flying](Flying.md)**
+    **[Optional Hardware](CompatibleHardware.md)**
+    **[Compatible Software](CompatibleSoftware.md)**
+    **[Hardware In-the Loop SIMulation (HILSIM)](HardwareInLoop.md)**
     1. **[Software In-the Loop SIMulation (SILSIM)](SoftwareInLoop.md)**
     1. **[Unreleased Features](UnreleasedFeatures.md)**
     1. **[Troubleshooting / FAQ](Troubleshooting.md)**
