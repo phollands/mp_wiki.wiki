@@ -14,7 +14,7 @@
     1. **[Ground Testing](GroundTest)**
     1. **[Flying](Flying)**
     1. **[Optional Hardware](CompatibleHardware)**
-    1. **[Compatible Software](CompatibleSoftware.md)**
+    1. **[Compatible Software](CompatibleSoftware)**
     1. **[Hardware In-the Loop SIMulation (HILSIM)](HardwareInLoop)**
     1. **[Software In-the Loop SIMulation (SILSIM)](SoftwareInLoop)**
     1. **[Unreleased Features](UnreleasedFeatures)**
