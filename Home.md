@@ -32,7 +32,7 @@ The UAV Dev Board team are proud to announce availability of the next major revi
 
 
 
-**[More News...](News.md)**
+**[More News...](News)**
 
 
 ## Hardware Specifications
@@ -44,9 +44,9 @@ It is intended for the do-it-yourselfer. By itself, it can be used to develop a 
 ## Already Have a UAV Dev Board?
   * [Join the uavdevboard google group to follow the latest development](http://groups.google.com/group/uavdevboard)
   * [Get set up to program your UAV Dev Board with the latest firmware (PDF)](http://gentlenav.googlecode.com/files/PICProgrammingGettingStarted.pdf)
-  * [How to get your UAV Dev Board set up, installed, and connected to the rest of your hardware](HowToInstall.md)
-  * [How to configure the firmware for your plane](HowToConfigure.md)
-  * [Troubleshooting problems with your UAV Dev Board](Troubleshooting.md)
+  * [How to get your UAV Dev Board set up, installed, and connected to the rest of your hardware](HowToInstall)
+  * [How to configure the firmware for your plane](HowToConfigure)
+  * [Troubleshooting problems with your UAV Dev Board](Troubleshooting)
   * [Contribute to the project](HowToContribute.md)
 
 
