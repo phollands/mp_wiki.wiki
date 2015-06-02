@@ -3,7 +3,7 @@
 **[Home](Home.md)**
 
 **MatrixPilot Firmware**
-  * **[MatrixPilot Info](MatrixPilot.md)**
+  * **[MatrixPilot Info](MatrixPilot)**
   * **[Status / Roadmap](ProjectStatus.md)**
   * **MatrixPilot Manual**
     1. **[Installation](HowToInstall.md)**
