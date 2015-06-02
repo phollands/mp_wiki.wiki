@@ -47,7 +47,7 @@ It is intended for the do-it-yourselfer. By itself, it can be used to develop a 
   * [How to get your UAV Dev Board set up, installed, and connected to the rest of your hardware](HowToInstall)
   * [How to configure the firmware for your plane](HowToConfigure)
   * [Troubleshooting problems with your UAV Dev Board](Troubleshooting)
-  * [Contribute to the project](HowToContribute.md)
+  * [Contribute to the project](HowToContribute)
 
 
 ## Related Projects and Sites
