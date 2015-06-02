@@ -4,31 +4,31 @@
 
 **MatrixPilot Firmware**
   * **[MatrixPilot Info](MatrixPilot)**
-  * **[Status / Roadmap](ProjectStatus.md)**
+  * **[Status / Roadmap](ProjectStatus)**
   * **MatrixPilot Manual**
-    1. **[Installation](HowToInstall.md)**
-    1. **[Configuration](HowToConfigure.md)**
-    1. **[Flight Plans](FlightPlans.md)**
-    1. **[Waypoints](WayPoints.md)**1.** **[UDB Logo](UDBLogo.md)**
-    1. **[Ground Testing](GroundTest.md)**
-    1. **[Flying](Flying.md)**
-    1. **[Optional Hardware](CompatibleHardware.md)**
+    1. **[Installation](HowToInstall)**
+    1. **[Configuration](HowToConfigure)**
+    1. **[Flight Plans](FlightPlans)**
+    1. **[Waypoints](WayPoints.md)**1.** **[UDB Logo](UDBLogo)**
+    1. **[Ground Testing](GroundTest)**
+    1. **[Flying](Flying)**
+    1. **[Optional Hardware](CompatibleHardware)**
     1. **[Compatible Software](CompatibleSoftware.md)**
-    1. **[Hardware In-the Loop SIMulation (HILSIM)](HardwareInLoop.md)**
-    1. **[Software In-the Loop SIMulation (SILSIM)](SoftwareInLoop.md)**
-    1. **[Unreleased Features](UnreleasedFeatures.md)**
-    1. **[Troubleshooting / FAQ](Troubleshooting.md)**
+    1. **[Hardware In-the Loop SIMulation (HILSIM)](HardwareInLoop)**
+    1. **[Software In-the Loop SIMulation (SILSIM)](SoftwareInLoop)**
+    1. **[Unreleased Features](UnreleasedFeatures)**
+    1. **[Troubleshooting / FAQ](Troubleshooting)**
   * **Development**
-    1. **[How To Help](HowToContribute.md)**
-    1. **[Using SVN](UsingSubversion.md)**
-    1. **[Build System](Makefile.md)**
-    1. **[Filesystem](Filesystem.md)**
-    1. **[Bootloaders](Bootloaders.md)**
-    1. **[Code Organization](CodeOrganization.md)**
-    1. **[UDB Coordinate Systems](UDBCoordinateSystems.md)**
-    1. **[Telemetry Formats](TelemetryFormats.md)**
-    1. **[Ground Controls Station Software GCS](GroundControlStation.md)**
-    1. **[STM32F4 Support](STM32Support.md)**
-    1. **[Toolchain for STM32F4](STM32Toolchain.md)**
+    1. **[How To Help](HowToContribute)**
+    1. **[Using SVN](UsingSubversion)**
+    1. **[Build System](Makefile)**
+    1. **[Filesystem](Filesystem)**
+    1. **[Bootloaders](Bootloaders)**
+    1. **[Code Organization](CodeOrganization)**
+    1. **[UDB Coordinate Systems](UDBCoordinateSystems)**
+    1. **[Telemetry Formats](TelemetryFormats)**
+    1. **[Ground Controls Station Software GCS](GroundControlStation)**
+    1. **[STM32F4 Support](STM32Support)**
+    1. **[Toolchain for STM32F4](STM32Toolchain)**
 
 **[On DIY Drones](http://diydrones.com/page/uav-devboard)**
