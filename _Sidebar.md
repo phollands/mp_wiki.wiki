@@ -1,6 +1,6 @@
 ### UAV Dev Board
 
-**[Home](Home.md)**
+**[Home](Home)**
 
 **MatrixPilot Firmware**
   * **[MatrixPilot Info](MatrixPilot)**
