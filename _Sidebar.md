@@ -9,8 +9,8 @@
     1. **[Installation](HowToInstall)**
     1. **[Configuration](HowToConfigure)**
     1. **[Flight Plans](FlightPlans)**
-    1. **[Waypoints](WayPoints)**1.** 
-  **[UDB Logo](UDBLogo)**
+    1. **[Waypoints](WayPoints)**
+    1. **[UDB Logo](UDBLogo)**
     1. **[Ground Testing](GroundTest)**
     1. **[Flying](Flying)**
     1. **[Optional Hardware](CompatibleHardware)**
