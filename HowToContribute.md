@@ -1,6 +1,6 @@
 ## Help test the latest, unreleased code
 
-You can grab the latest development code by checking out a copy using subversion from the gentlenav google code site.  You can find our instructions for using subversion [here](UsingSubversion.md).  If you run development code, you should also subscribe to the [uavdevboard google group](http://groups.google.com/group/uavdevboard) to keep up to date with the problems, fixes, and changes going into the code.
+You can grab the latest development code by checking out a copy using subversion from the gentlenav google code site.  You can find our instructions for using subversion [here](UsingSubversion).  If you run development code, you should also subscribe to the [uavdevboard google group](http://groups.google.com/group/uavdevboard) to keep up to date with the problems, fixes, and changes going into the code.
 
 
 ## Contribute your working configuration
@@ -20,4 +20,4 @@ If you feel like you have a good handle of the current state and active developm
 
 ## Contribute code
 
-To contribute changes, improvements, or new features to the code, you should make sure you're running the latest development version of the code from the subversion repository.  [More info here](UsingSubversion.md).
+To contribute changes, improvements, or new features to the code, you should make sure you're running the latest development version of the code from the subversion repository.  [More info here](UsingSubversion).
